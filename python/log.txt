@@ -1,0 +1,124 @@
+[INFO] [\main.py]: Running main.py as is.
+[INFO] [\scopus\key_rand.py]: f69f979012deb0b38a0f7e6907ac66f2 selected as Pyblio key.
+[INFO] [\scopus\init.py]: Starting scopus module init.
+[INFO] [\scopus\init.py]: Pyblio key works with f69f979012deb0b38a0f7e6907ac66f2
+[INFO] [\main.py]: Retrieving from scopus module using AUID/scopusID 56582818700
+[INFO] [\jjson.py]: Writting to temps\raw_scopus
+[INFO] [\jjson.py]: Writting to temps\cleaned_raw_scopus
+[INFO] [\main.py]: Calling Joiner object
+[INFO] [\joiner\__init__.py]: --Starting joiner one--
+[INFO] [\joiner\__init__.py]: Executing 56 threads
+[INFO] [\jjson.py]: Writting to temps\temp_completed_result
+[INFO] [\joiner\__init__.py]: --Starting joiner two--
+[INFO] [\jjson.py]: Writting to temps\completed_result
+[INFO] [\main.py]: Calling Submit object
+[INFO] [\submit\__init__.py]: Submit object created
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100901206 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.11591/ijai.v13.i3.pp3404-3413 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 17929 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1186/s12859-023-05493-9 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 17800156712 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1007/s44196-023-00339-x for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100200805 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1038/s41598-023-40965-1 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 23602 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1186/s12911-023-02233-0 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 17979 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1007/s11517-023-02835-w for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100906923 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.3991/ijoe.v19i17.42499 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21101185295 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1109/ICoDSA58501.2023.10277367 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21101185295 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1109/ICoDSA58501.2023.10277016 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21101185295 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1109/ICoDSA58501.2023.10277564 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100780477 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1016/j.imu.2023.101360 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100780477 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1016/j.imu.2022.101150 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 10600153309 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1371/journal.pone.0277932 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21101054449 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.3390/jcm11216454 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 24800 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1007/s00521-022-07217-1 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100799500 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.11591/ijeecs.v26.i3.pp1643-1650 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21101023180 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.19101/IJATEE.2021.875067 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 130124 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.3390/s22062329 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100856637 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.23919/EECSI56542.2022.9946586 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100856637 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.23919/EECSI56542.2022.9946544 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100780477 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1016/j.imu.2022.101136 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100830173 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.7717/PEERJ-CS.825 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 130124 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.3390/s21238007 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 23602 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1186/s12911-021-01571-1 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100826382 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.11591/EEI.V10I4.3060 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100256101 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.12928/TELKOMNIKA.v19i4.18878 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100256101 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.12928/TELKOMNIKA.v19i3.18876 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100256101 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.12928/TELKOMNIKA.v19i3.18877 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21101082205 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1109/ICIMCIS53775.2021.9699331 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100374601 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1109/ACCESS.2021.3092631 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100799500 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.11591/ijeecs.v21.i4.pp159-167 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100780477 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1016/j.imu.2020.100507 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 12264 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1016/j.future.2020.07.021 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 10600153309 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1371/journal.pone.0229838 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 130053 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1088/1742-6596/1500/1/012131 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100374601 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1109/ACCESS.2020.3034367 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100780477 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1016/j.imu.2020.100441 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100829272 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.3390/electronics9010135 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21101007370 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1109/ICECOS47637.2019.8984545 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100987485 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1109/ICIMCIS48181.2019.8985206 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100829268 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.3390/app9142921 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100199795 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.3390/a12060118 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100926502 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1109/ITC-CSCC.2019.8793335 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 130053 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1088/1742-6596/1196/1/012003 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100899280 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1109/ICECOS.2018.8605200 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100899280 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1109/ICECOS.2018.8605180 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100899280 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1109/ICECOS.2018.8605215 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100899280 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1109/ICECOS.2018.8605249 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100799500 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.11591/ijeecs.v11.i2.pp791-796 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 19700200831 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1088/1757-899X/403/1/012082 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 19700200831 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1088/1757-899X/190/1/012029 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100985716 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1109/ICECOS.2017.8167133 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100851204 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1109/ICECOS.2017.8167125 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\scopus.py]: Updating fields based on sourceid 21100856637 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\update\ki_kid.py]: Updating fields based on doi 10.1088/1757-899X/190/1/012029 for karya_ilmiah and karya_ilmiah_dosen
+[INFO] [\submit\__init__.py]: 56/56 works submitted!

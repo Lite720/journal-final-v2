@@ -1,0 +1,406 @@
+[DEBUG] [\scopus\key_rand.py] ln 10: Reading scopus\keys.txt
+[DEBUG] [\scopus\key_rand.py] ln 13: f69f979012deb0b38a0f7e6907ac66f2 selected as Pyblio key
+[DEBUG] [\scopus\init.py] ln 8: Checking if Pyblio key is right or not.
+[DEBUG] [\scopus\init.py] ln 14: Pyblio's config file C:\Users\user\.config\pybliometrics.cfg
+[DEBUG] [\scopus\init.py] ln 15: Init with f69f979012deb0b38a0f7e6907ac66f2
+[DEBUG] [\scopus\init.py] ln 17: Testing AU-ID 56582818700 Search.
+[DEBUG] [\scopus\init.py] ln 20: Pyblio key works with f69f979012deb0b38a0f7e6907ac66f2 returns 56 amount.
+[DEBUG] [\main.py] ln 45: PHASE 1
+[DEBUG] [\main.py] ln 47: Creating Scopus object
+[DEBUG] [\scopus\__init__.py] ln 12: 56582818700 set to Scopus object
+[DEBUG] [\scopus\__init__.py] ln 14: Using scopus.get_author_works search to write a json
+[DEBUG] [\scopus\get_author_works.py] ln 12: ScopusSearch succeded 56 data found
+[DEBUG] [\jjson.py] ln 11: Passing through scopus_to_JSON
+[DEBUG] [\jjson.py] ln 12: Writting to temps\raw_scopus
+[DEBUG] [\scopus\__init__.py] ln 17: Using scopus.clean_raw_data remove_non_fields to write a json
+[DEBUG] [\scopus\clean_raw_data.py] ln 21: Removing fields
+[DEBUG] [\jjson.py] ln 27: Reading temps\raw_scopus.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 19: Passing through list_to_JSON
+[DEBUG] [\jjson.py] ln 20: Writting to temps\cleaned_raw_scopus
+[DEBUG] [\scopus\clean_raw_data.py] ln 41: Spent 0.02759552001953125 removing fields
+[DEBUG] [\main.py] ln 51: PHASE 2
+[DEBUG] [\main.py] ln 53: Creating Joiner object
+[DEBUG] [\jjson.py] ln 27: Reading temps\cleaned_raw_scopus.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\doi_unsri_scopus_db.json, passing through read_from_JSON
+[DEBUG] [\joiner\__init__.py] ln 28: Executing 56 threads of joiner\joiner_function
+[DEBUG] [\joiner\with_unsri_db.py] ln 22: Doi in this thread not found: 10.1109/icecos.2017.8167125
+[DEBUG] [\jjson.py] ln 19: Passing through list_to_JSON
+[DEBUG] [\jjson.py] ln 20: Writting to temps\temp_completed_result
+[DEBUG] [\jjson.py] ln 27: Reading temps\temp_completed_result.json, passing through read_from_JSON
+[DEBUG] [\joiner\__init__.py] ln 42: --Linear part--
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 1/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 2/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 3/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 4/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 5/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 6/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 7/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 8/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 9/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 10/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 11/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 12/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 13/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 14/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 15/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 16/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 17/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 18/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 19/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 20/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 21/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 22/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 23/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 24/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 25/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 26/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 27/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 28/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 29/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 30/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 31/56: 
+[DEBUG] [\joiner\with_crossref.py] ln 23: Crossref: response failed, or doi false..
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 32/56: 
+[DEBUG] [\joiner\with_crossref.py] ln 23: Crossref: response failed, or doi false..
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 33/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 34/56: 
+[DEBUG] [\joiner\with_crossref.py] ln 23: Crossref: response failed, or doi false..
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 35/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 36/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 37/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 38/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 39/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 40/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 41/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 42/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 43/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 44/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 45/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 46/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 47/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 48/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 49/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 50/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 51/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 52/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 53/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 54/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 55/56: 
+[DEBUG] [\joiner\__init__.py] ln 45: Linear part: 56/56: 
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\joiner\with_jki.py] ln 30: Error in language detection Need to load profiles.
+[DEBUG] [\joiner\with_jki.py] ln 30: Error in language detection Need to load profiles.
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 27: Reading temps\e_issn_jid_db.json, passing through read_from_JSON
+[DEBUG] [\jjson.py] ln 19: Passing through list_to_JSON
+[DEBUG] [\jjson.py] ln 20: Writting to temps\completed_result
+[DEBUG] [\main.py] ln 57: PHASE 3
+[DEBUG] [\main.py] ln 59: Creating Submit object
+[DEBUG] [\submit\__init__.py] ln 16: Submit object created
+[DEBUG] [\jjson.py] ln 27: Reading temps\completed_result.json, passing through read_from_JSON
+[DEBUG] [\submit\__init__.py] ln 18: Check if type is dict -> <class 'dict'>
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 0: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 0: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100901206 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 0: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.11591/ijai.v13.i3.pp3404-3413 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 1: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 1: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 17929 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 1: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1186/s12859-023-05493-9 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 2: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 2: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 17800156712 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 2: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1007/s44196-023-00339-x for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 3: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 3: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100200805 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 3: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1038/s41598-023-40965-1 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 4: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 4: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 23602 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 4: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1186/s12911-023-02233-0 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 5: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 5: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 17979 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 5: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1007/s11517-023-02835-w for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 6: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 6: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100906923 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 6: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.3991/ijoe.v19i17.42499 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 7: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 7: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21101185295 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 7: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1109/ICoDSA58501.2023.10277367 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 8: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 8: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21101185295 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 8: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1109/ICoDSA58501.2023.10277016 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 9: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 9: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21101185295 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 9: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1109/ICoDSA58501.2023.10277564 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 10: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 10: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100780477 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 10: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1016/j.imu.2023.101360 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 11: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 11: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100780477 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 11: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1016/j.imu.2022.101150 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 12: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 12: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 10600153309 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 12: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1371/journal.pone.0277932 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 13: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 13: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21101054449 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 13: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.3390/jcm11216454 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 14: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 14: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 24800 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 14: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1007/s00521-022-07217-1 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 15: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 15: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100799500 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 15: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.11591/ijeecs.v26.i3.pp1643-1650 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 16: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 16: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21101023180 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 16: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.19101/IJATEE.2021.875067 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 17: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 17: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 130124 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 17: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.3390/s22062329 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 18: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 18: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100856637 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 18: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.23919/EECSI56542.2022.9946586 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 19: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 19: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100856637 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 19: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.23919/EECSI56542.2022.9946544 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 20: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 20: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100780477 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 20: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1016/j.imu.2022.101136 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 21: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 21: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100830173 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 21: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.7717/PEERJ-CS.825 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 22: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 22: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 130124 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 22: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 134: >> Spesifically creating a dosen new kid_id 59
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.3390/s21238007 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 23: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 23: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 23602 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 23: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1186/s12911-021-01571-1 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 24: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 24: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100826382 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 24: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.11591/EEI.V10I4.3060 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 25: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 25: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100256101 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 25: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.12928/TELKOMNIKA.v19i4.18878 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 26: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 26: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100256101 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 26: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.12928/TELKOMNIKA.v19i3.18876 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 27: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 27: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100256101 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 27: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.12928/TELKOMNIKA.v19i3.18877 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 28: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 28: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21101082205 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 28: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1109/ICIMCIS53775.2021.9699331 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 29: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 29: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100374601 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 29: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1109/ACCESS.2021.3092631 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 30: (update ki/kid None), (update scopus None)
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 31: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 31: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100799500 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 31: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.11591/ijeecs.v21.i4.pp159-167 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 32: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 32: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100780477 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 32: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1016/j.imu.2020.100507 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 33: (update ki/kid None), (update scopus None)
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 34: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 34: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 12264 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 34: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1016/j.future.2020.07.021 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 35: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 35: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 10600153309 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 35: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1371/journal.pone.0229838 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 36: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 36: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 130053 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 36: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1088/1742-6596/1500/1/012131 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 37: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 37: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100374601 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 37: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1109/ACCESS.2020.3034367 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 38: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 38: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100780477 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 38: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1016/j.imu.2020.100441 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 39: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 39: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100829272 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 39: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.3390/electronics9010135 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 40: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 40: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21101007370 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 40: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1109/ICECOS47637.2019.8984545 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 41: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 41: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100987485 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 41: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1109/ICIMCIS48181.2019.8985206 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 42: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 42: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100829268 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 42: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.3390/app9142921 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 43: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 43: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100199795 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 43: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.3390/a12060118 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 44: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 44: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100926502 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 44: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1109/ITC-CSCC.2019.8793335 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 45: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 45: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 130053 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 45: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1088/1742-6596/1196/1/012003 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 46: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 46: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100899280 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 46: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1109/ICECOS.2018.8605200 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 47: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 47: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100899280 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 47: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1109/ICECOS.2018.8605180 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 48: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 48: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100899280 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 48: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1109/ICECOS.2018.8605215 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 49: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 49: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100899280 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 49: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1109/ICECOS.2018.8605249 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 50: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 50: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100799500 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 50: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.11591/ijeecs.v11.i2.pp791-796 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 51: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 51: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 19700200831 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 51: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1088/1757-899X/403/1/012082 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 52: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 52: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 19700200831 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 52: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1088/1757-899X/190/1/012029 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 53: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 53: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100985716 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 53: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1109/ICECOS.2017.8167133 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 54: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 54: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100851204 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 54: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1109/ICECOS.2017.8167125 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 42: >>>> Decided work 55: (update ki/kid True), (update scopus True)
+[DEBUG] [\submit\__init__.py] ln 45: >> Work 55: Updating jurnal_scopus entry.
+[DEBUG] [\submit\update\scopus.py] ln 35: Updating fields based on sourceid 21100856637 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 49: >> Work 55: Updating karya_ilmiah and karya_ilmiah_dosen entry.
+[DEBUG] [\submit\update\ki_kid.py] ln 166: Updating fields based on doi 10.1088/1757-899X/190/1/012029 for karya_ilmiah and karya_ilmiah_dosen
+[DEBUG] [\submit\__init__.py] ln 61: Not submitted count 0
+[DEBUG] [\submit\__init__.py] ln 62: Submitted count 56/56

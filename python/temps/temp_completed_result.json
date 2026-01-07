@@ -1,0 +1,998 @@
+[
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Multi-scale input reconstruction network and one-stage instance segmentation for enhancing heart defect prediction rate",
+    "nama_jurnal": "IAES International Journal of Artificial Intelligence",
+    "sourceid": "21100901206",
+    "cover_date": "2024-09-01",
+    "doi": "10.11591/ijai.v13.i3.pp3404-3413",
+    "scopus_eid": "2-s2.0-85200035582",
+    "issn": "20894872",
+    "eissn": "22528938",
+    "authors": "Sutarno (57211890268); Nurmaini, Siti (26639610000); Sapitri, Ade Iriani (57220031593); Rachmatullah, Muhammad Naufal (57204825846); Tutuko, Bambang (53265010700); Darmawahyuni, Annisa (57212509655); Firdaus (56582818700); Islami, Anggun (58034331300); Samsuryadi (57203454126)",
+    "authors_affils": "Sutarno, Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, South Sumatera, Indonesia; Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, South Sumatera, Indonesia; Sapitri A.I., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, South Sumatera, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, South Sumatera, Indonesia; Tutuko B., Faculty of Computer Science, Universitas Sriwijaya, South Sumatera, Indonesia; Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, South Sumatera, Indonesia; Firdaus, Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, South Sumatera, Indonesia; Islami A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, South Sumatera, Indonesia; Samsuryadi, Department of Informatic Engineering, Faculty of Computer Science, Universitas Sriwijaya, South Sumatera, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, South Sumatera, Indonesia; email: sitinurmaini@gmail.com"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Automatic echocardiographic anomalies interpretation using a stacked residual-dense network model",
+    "nama_jurnal": "BMC Bioinformatics",
+    "sourceid": "17929",
+    "cover_date": "2023-12-01",
+    "doi": "10.1186/s12859-023-05493-9",
+    "scopus_eid": "2-s2.0-85172762107",
+    "issn": null,
+    "eissn": "14712105",
+    "authors": "Nurmaini, Siti (26639610000); Sapitri, Ade Iriani (57220031593); Tutuko, Bambang (53265010700); Rachmatullah, Muhammad Naufal (57204825846); Rini, Dian Palupi (55946417500); Darmawahyuni, Annisa (57212509655); Firdaus, Firdaus (56582818700); Mandala, Satria (57193871656); Nova, Ria (57210234221); Bernolian, Nuswil (57191055928)",
+    "authors_affils": "Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Sapitri A.I., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia, Doctoral Program, Faculty of Engineering, Universitas Sriwijaya, Palembang, Indonesia; Tutuko B., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Rini D.P., Department of Informatic Engineering, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Firdaus F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Mandala S., Human Centric Engineering, School of Computing, Telkom University, Bandung, Indonesia; Nova R., Division of Pediatric Cardiology, Department of Child Health, Mohammad Hoesin General Hospital, Palembang, Indonesia; Bernolian N., Division of Fetomaternal, Department of Obstetrics and Gynaecology, Mohammad Hoesin General Hospital, Palembang, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Accurate Fetal QRS-Complex Classification from Abdominal Electrocardiogram Using Deep Learning",
+    "nama_jurnal": "International Journal of Computational Intelligence Systems",
+    "sourceid": "17800156712",
+    "cover_date": "2023-12-01",
+    "doi": "10.1007/s44196-023-00339-x",
+    "scopus_eid": "2-s2.0-85172111041",
+    "issn": "18756891",
+    "eissn": "18756883",
+    "authors": "Darmawahyuni, Annisa (57212509655); Tutuko, Bambang (53265010700); Nurmaini, Siti (26639610000); Rachmatullah, Muhammad Naufal (57204825846); Ardiansyah, Muhammad (57193566894); Firdaus, Firdaus (56582818700); Sapitri, Ade Iriani (57220031593); Islami, Anggun (58034331300)",
+    "authors_affils": "Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Tutuko B., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Ardiansyah M., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Firdaus F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Sapitri A.I., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Islami A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Robust electrocardiogram delineation model for automatic morphological abnormality interpretation",
+    "nama_jurnal": "Scientific Reports",
+    "sourceid": "21100200805",
+    "cover_date": "2023-12-01",
+    "doi": "10.1038/s41598-023-40965-1",
+    "scopus_eid": "2-s2.0-85168586522",
+    "issn": null,
+    "eissn": "20452322",
+    "authors": "Nurmaini, Siti (26639610000); Darmawahyuni, Annisa (57212509655); Rachmatullah, Muhammad Naufal (57204825846); Firdaus, Firdaus (56582818700); Sapitri, Ade Iriani (57220031593); Tutuko, Bambang (53265010700); Tondas, Alexander Edo (57211111907); Putra, Muhammad Hafizh Permana (58546083200); Islami, Anggun (58034331300)",
+    "authors_affils": "Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Firdaus F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Sapitri A.I., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Tutuko B., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Tondas A.E., Department of Cardiology and Vascular Medicine, Dr. Mohammad Hoesin Hospital, Palembang, 30126, Indonesia; Putra M.H.P., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Islami A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: siti_nurmaini@unsri.ac.id; A. Darmawahyuni; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: annisadarmawahyuni@unsri.ac.id; B. Tutuko; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: bambangtutuko60@gmail.com"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Improved delineation model of a standard 12-lead electrocardiogram based on a deep learning algorithm",
+    "nama_jurnal": "BMC Medical Informatics and Decision Making",
+    "sourceid": "23602",
+    "cover_date": "2023-12-01",
+    "doi": "10.1186/s12911-023-02233-0",
+    "scopus_eid": "2-s2.0-85165964579",
+    "issn": null,
+    "eissn": "14726947",
+    "authors": "Darmawahyuni, Annisa (57212509655); Nurmaini, Siti (26639610000); Rachmatullah, Muhammad Naufal (57204825846); Avi, Prazna Paramitha (58509430200); Teguh, Samuel Benedict Putra (58039713200); Sapitri, Ade Iriani (57220031593); Tutuko, Bambang (53265010700); Firdaus, Firdaus (56582818700)",
+    "authors_affils": "Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Avi P.P., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Teguh S.B.P., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Sapitri A.I., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Tutuko B., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Firdaus F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "CervicoXNet: an automated cervicogram interpretation network",
+    "nama_jurnal": "Medical and Biological Engineering and Computing",
+    "sourceid": "17979",
+    "cover_date": "2023-09-01",
+    "doi": "10.1007/s11517-023-02835-w",
+    "scopus_eid": "2-s2.0-85153357802",
+    "issn": "01400118",
+    "eissn": "17410444",
+    "authors": "Nurmaini, Siti (26639610000); Rachmatullah, Muhammad Naufal (57204825846); Agustiansyah, Patiyus (57267985000); Partan, Radiyati Umi (57190664693); Tutuko, Bambang (53265010700); Rini, Dian Palupi (55946417500); Darmawahyuni, Annisa (57212509655); Firdaus, Firdaus (56582818700); Sapitri, Ade Iriani (57220031593); Arum, Akhiar Wista (57206721208)",
+    "authors_affils": "Nurmaini S., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Agustiansyah P., Department of Obstetrics and Gynaecology, Division of Oncology-Gynaecology, Mohammad Hoesin General Hospital, Palembang, Indonesia; Partan R.U., Department of Internal Medicine, Mohammad Hoesin General Hospital, Palembang, Indonesia; Tutuko B., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Rini D.P., Department of Informatic Engineering, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Darmawahyuni A., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Firdaus F., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Sapitri A.I., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Arum A.W., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; email: sitinurmaini@gmail.com"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Empowering AI-Diagnosis: Deep Learning Abilities for Accurate Atrial Fibrillation Classification",
+    "nama_jurnal": "International journal of online and biomedical engineering",
+    "sourceid": "21100906923",
+    "cover_date": "2023-01-01",
+    "doi": "10.3991/ijoe.v19i17.42499",
+    "scopus_eid": "2-s2.0-85184182130",
+    "issn": null,
+    "eissn": "26268493",
+    "authors": "Tutuko, Bambang (53265010700); Darmawahyuni, Annisa (57212509655); Nurmaini, Siti (26639610000); Rachmatullah, Muhammad Naufal (57204825846); Firdaus, Firdaus (56582818700); Sutarno, Sutarno (59139239800); Passarella, Rossi (35318287200); Sapitri, Ade Iriani (57220031593); Islami, Anggun (58034331300); Ramansyah, Muhammad Wahyu (58865588500); Hadi, Muhammad Isra Al (58290657100)",
+    "authors_affils": "Tutuko B., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Darmawahyuni A., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Nurmaini S., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Firdaus F., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Sutarno S., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Passarella R., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Sapitri A.I., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Islami A., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Ramansyah M.W., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Hadi M.I.A., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; email: sitinurmaini@gmail.com"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "A Deep Learning Approach for Automated Prediction of Cardiac Arrest from Vital Sign Data of Intensive Care Unit Patients",
+    "nama_jurnal": "2023 International Conference on Data Science and Its Applications, ICoDSA 2023",
+    "sourceid": "21101185295",
+    "cover_date": "2023-01-01",
+    "doi": "10.1109/ICoDSA58501.2023.10277367",
+    "scopus_eid": "2-s2.0-85175643043",
+    "issn": null,
+    "eissn": null,
+    "authors": "Islami, Anggun (58034331300); Firdaus, Firdaus (56582818700); Tutuko, Bambang (53265010700); Nurmaini, Siti (26639610000); Darmawahyuni, Annisa (57212509655); Rachmatullah, Muhammad Naufal (57204825846); Sapitri, Ade Iriani (57220031593); Oktaviani, Haqiqi (58679922700)",
+    "authors_affils": "Islami A., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, Palembang, Indonesia; Firdaus F., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, Palembang, Indonesia; Tutuko B., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, Palembang, Indonesia; Nurmaini S., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, Palembang, Indonesia; Darmawahyuni A., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, Palembang, Indonesia; Rachmatullah M.N., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, Palembang, Indonesia; Sapitri A.I., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, Palembang, Indonesia; Oktaviani H., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, Palembang, Indonesia",
+    "correspondance": "F. Firdaus; Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, Palembang, South Sumatera, Indonesia; email: virdauz@gmail.com"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "Deep Learning for Fetal QRS-complex Classification in Noninvasive Fetal Electrocardiogram",
+    "nama_jurnal": "2023 International Conference on Data Science and Its Applications, ICoDSA 2023",
+    "sourceid": "21101185295",
+    "cover_date": "2023-01-01",
+    "doi": "10.1109/ICoDSA58501.2023.10277016",
+    "scopus_eid": "2-s2.0-85175639013",
+    "issn": null,
+    "eissn": null,
+    "authors": "Darmawahyuni, Annisa (57212509655); Tutuko, Bambang (53265010700); Rachmatullah, Muhammad Naufal (57204825846); Nurmaini, Siti (26639610000); Firdaus, Firdaus (56582818700); Ardiansyah, Muhammad (57193566894); Sapitri, Ade Iriani (57220031593); Islami, Anggun (58034331300)",
+    "authors_affils": "Darmawahyuni A., Sriwijaya University, Intelligent System Research Group, Faculty of Computer Science, South Sumatera, Palembang, Indonesia; Tutuko B., Sriwijaya University, Intelligent System Research Group, Faculty of Computer Science, South Sumatera, Palembang, Indonesia; Rachmatullah M.N., Sriwijaya University, Intelligent System Research Group, Faculty of Computer Science, South Sumatera, Palembang, Indonesia; Nurmaini S., Sriwijaya University, Intelligent System Research Group, Faculty of Computer Science, South Sumatera, Palembang, Indonesia; Firdaus F., Sriwijaya University, Intelligent System Research Group, Faculty of Computer Science, South Sumatera, Palembang, Indonesia; Ardiansyah M., Sriwijaya University, Intelligent System Research Group, Faculty of Computer Science, South Sumatera, Palembang, Indonesia; Sapitri A.I., Sriwijaya University, Intelligent System Research Group, Faculty of Computer Science, South Sumatera, Palembang, Indonesia; Islami A., Sriwijaya University, Intelligent System Research Group, Faculty of Computer Science, South Sumatera, Palembang, Indonesia",
+    "correspondance": "A. Darmawahyuni; Sriwijaya University, Intelligent System Research Group, Faculty of Computer Science, Palembang, South Sumatera, Indonesia; email: riset.annisadarmawahyuni@gmail.com"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "Yolact-based Approach for Real-Time Fetal Heart Segmentation",
+    "nama_jurnal": "2023 International Conference on Data Science and Its Applications, ICoDSA 2023",
+    "sourceid": "21101185295",
+    "cover_date": "2023-01-01",
+    "doi": "10.1109/ICoDSA58501.2023.10277564",
+    "scopus_eid": "2-s2.0-85175612899",
+    "issn": null,
+    "eissn": null,
+    "authors": "Sapitri, Ade Iriani (57220031593); Nurmaini, Siti (26639610000); Rachmatullah, Muhammad Naufal (57204825846); Darmawahyuni, Annisa (57212509655); Firdaus, Firdaus (56582818700); Islami, Anggun (58034331300)",
+    "authors_affils": "Sapitri A.I., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, Palembang, Indonesia; Nurmaini S., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, Palembang, Indonesia; Rachmatullah M.N., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, Palembang, Indonesia; Darmawahyuni A., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, Palembang, Indonesia; Firdaus F., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, Palembang, Indonesia; Islami A., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, Palembang, Indonesia",
+    "correspondance": null
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Real time mobile AI-assisted cervicography interpretation system",
+    "nama_jurnal": "Informatics in Medicine Unlocked",
+    "sourceid": "21100780477",
+    "cover_date": "2023-01-01",
+    "doi": "10.1016/j.imu.2023.101360",
+    "scopus_eid": "2-s2.0-85172881251",
+    "issn": "23529148",
+    "eissn": null,
+    "authors": "Nurmaini, Siti (26639610000); Rachmatullah, Muhammad Naufal (57204825846); Sanif, Rizal (57192893019); Agustiansyah, Patiyus (57267985000); Sastradinata, Irawan (57210233998); Legiran, Legiran (57829607200); Darmawahyuni, Annisa (57212509655); Sapitri, Ade Iriani (57220031593); Islami, Anggun (58034331300); Firdaus, Firdaus (56582818700); Tutuko, Bambang (53265010700); Ridho Lubis, Nur Muhammad Erji (58626890600)",
+    "authors_affils": "Nurmaini S., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Sanif R., Obstetrics and Gynecology Department, Dr Mohammad Hoesin General Hospital, Indonesia; Agustiansyah P., Obstetrics and Gynecology Department, Dr Mohammad Hoesin General Hospital, Indonesia; Sastradinata I., Obstetrics and Gynecology Department, Dr Mohammad Hoesin General Hospital, Indonesia; Legiran L., Anatomy Department, Faculty of Medicine, Universitas Sriwijaya, Palembang, Indonesia; Darmawahyuni A., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Sapitri A.I., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Islami A., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Firdaus F., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Tutuko B., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Ridho Lubis N.M.E., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science Universitas Sriwijaya, Palembang, 30139, Indonesia; email: sitinurmaini@gmail.com; M.N. Rachmatullah; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: naufalrachmatullah@gmail.com"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Deep learning-based real time detection for cardiac objects with fetal ultrasound video",
+    "nama_jurnal": "Informatics in Medicine Unlocked",
+    "sourceid": "21100780477",
+    "cover_date": "2023-01-01",
+    "doi": "10.1016/j.imu.2022.101150",
+    "scopus_eid": "2-s2.0-85144925674",
+    "issn": "23529148",
+    "eissn": null,
+    "authors": "Iriani Sapitri, Ade (57220031593); Nurmaini, Siti (26639610000); Naufal Rachmatullah, Muhammad (57204825846); Tutuko, Bambang (53265010700); Darmawahyuni, Annisa (57212509655); Firdaus, Firdaus (56582818700); Rini, Dian Palupi (55946417500); Islami, Anggun (58034331300)",
+    "authors_affils": "Iriani Sapitri A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia, Doctoral Program, Faculty of Engineering, Universitas Sriwijaya, Palembang, 30139, Indonesia; Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Naufal Rachmatullah M., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Tutuko B., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Firdaus F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Rini D.P., Department of Informatics Engineering, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Islami A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "DAE-ConvBiLSTM: End-to-end learning single-lead electrocardiogram signal for heart abnormalities detection",
+    "nama_jurnal": "PLoS ONE",
+    "sourceid": "10600153309",
+    "cover_date": "2022-12-01",
+    "doi": "10.1371/journal.pone.0277932",
+    "scopus_eid": "2-s2.0-85145425171",
+    "issn": null,
+    "eissn": "19326203",
+    "authors": "Tutuko, Bambang (53265010700); Darmawahyuni, Annisa (57212509655); Nurmaini, Siti (26639610000); Tondas, Alexander Edo (57211111907); Rachmatullah, Muhammad Naufal (57204825846); Teguh, Samuel Benedict Putra (58039713200); Firdaus, Firdaus (56582818700); Sapitri, Ade Iriani (57220031593); Passarella, Rossi (35318287200)",
+    "authors_affils": "Tutuko B., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Tondas A.E., Department of Cardiology & Vascular Medicine, Dr. Mohammad Hoesin Hospital, Palembang, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Teguh S.B.P., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Firdaus F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Sapitri A.I., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Passarella R., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia",
+    "correspondance": "A. Darmawahyuni; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; email: annisadarmawahyuni@unsri.ac.id; S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; email: sitinurmaini@gmail.com"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Deep Learning for Improving the Effectiveness of Routine Prenatal Screening for Major Congenital Heart Diseases",
+    "nama_jurnal": "Journal of Clinical Medicine",
+    "sourceid": "21101054449",
+    "cover_date": "2022-11-01",
+    "doi": "10.3390/jcm11216454",
+    "scopus_eid": "2-s2.0-85141733670",
+    "issn": null,
+    "eissn": "20770383",
+    "authors": "Nurmaini, Siti (26639610000); Partan, Radiyati Umi (57190664693); Bernolian, Nuswil (57191055928); Sapitri, Ade Iriani (57220031593); Tutuko, Bambang (53265010700); Rachmatullah, Muhammad Naufal (57204825846); Darmawahyuni, Annisa (57212509655); Firdaus, Firdaus (56582818700); Mose, Johanes C. (55967415500)",
+    "authors_affils": "Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Partan R.U., Internal Medicine, Mohammad Hoesin General Hospital, Palembang, 30126, Indonesia; Bernolian N., Division of Fetomaternal, Department of Obstetrics and Gynaecology, Mohammad Hoesin General Hospital, Palembang, 30126, Indonesia; Sapitri A.I., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Tutuko B., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Firdaus F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Mose J.C., Department of Obstetrics and Gynaecology, Faculty of Medicine, Padjajaran University, Bandung, 45363, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "An improved semantic segmentation with region proposal network for cardiac defect interpretation",
+    "nama_jurnal": "Neural Computing and Applications",
+    "sourceid": "24800",
+    "cover_date": "2022-08-01",
+    "doi": "10.1007/s00521-022-07217-1",
+    "scopus_eid": "2-s2.0-85128312915",
+    "issn": "09410643",
+    "eissn": "14333058",
+    "authors": "Nurmaini, Siti (26639610000); Tama, Bayu Adhi (55847313400); Rachmatullah, Muhammad Naufal (57204825846); Darmawahyuni, Annisa (57212509655); Sapitri, Ade Iriani (57220031593); Firdaus, Firdaus (56582818700); Tutuko, Bambang (53265010700)",
+    "authors_affils": "Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, South Sumatera, Palembang, 30139, Indonesia; Tama B.A., Data Science Group, Institute for Basic Science (IBS), Daejeon, 34126, South Korea; Rachmatullah M.N., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, South Sumatera, Palembang, 30139, Indonesia; Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, South Sumatera, Palembang, 30139, Indonesia; Sapitri A.I., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, South Sumatera, Palembang, 30139, Indonesia; Firdaus F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, South Sumatera, Palembang, 30139, Indonesia; Tutuko B., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, South Sumatera, Palembang, 30139, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, South Sumatera, 30139, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "The employment of gamification towards excellence in police services management",
+    "nama_jurnal": "Indonesian Journal of Electrical Engineering and Computer Science",
+    "sourceid": "21100799500",
+    "cover_date": "2022-06-01",
+    "doi": "10.11591/ijeecs.v26.i3.pp1643-1650",
+    "scopus_eid": "2-s2.0-85131640854",
+    "issn": "25024752",
+    "eissn": "25024760",
+    "authors": "Raflesia, Sarifah Putri (57189212932); Rusdy, Taufiqurrahman (57733414400); Lestarini, Dinda (57189223313); Firdaus (56582818700); Hardiyanti, Dinna Yunika (57217117465)",
+    "authors_affils": "Raflesia S.P., Faculty of Computer Science, Universitas Sriwijaya, Indralaya, Indonesia; Rusdy T., Kementerian Pertahanan Republik Indonesia, Jakarta, Indonesia; Lestarini D., Database and Big Data Laboratory, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Firdaus, Faculty of Computer Science, Universitas Sriwijaya, Indralaya, Indonesia; Hardiyanti D.Y., Electronic Data Processing and Decision Support System Laboratory, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia",
+    "correspondance": "S.P. Raflesia; Computer Science Faculty, Univeritas Sriwijaya, Indralaya, Kabupaten Ogan Ilir, South Sumatera, Indonesia; email: sarifah@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "A combined hydrological and hydraulic model for flood prediction in Buah river subsystem area, Palembang city",
+    "nama_jurnal": "International Journal of Advanced Technology and Engineering Exploration",
+    "sourceid": "21101023180",
+    "cover_date": "2022-03-01",
+    "doi": "10.19101/IJATEE.2021.875067",
+    "scopus_eid": "2-s2.0-85130023064",
+    "issn": "23945443",
+    "eissn": "23947454",
+    "authors": "Firdaus (56582818700); Putranto, Dinar Dwi Anugerah (57197847910); Juliana, Imrotul Chalimah (57193694034)",
+    "authors_affils": "Firdaus, Department of Civil Engineering, Faculty of Engineering, Sriwijaya University, Jl. R. Soeprapto, Bukit Besar South Sumatera, Palembang, Indonesia; Putranto D.D.A., Department of Civil Engineering and Planning, Faculty of Engineering, Sriwijaya University, Jl. Raya Palembang-Prabumulih South Sumatera, Inderalaya, Indonesia; Juliana I.C., Department of Civil Engineering, Faculty of Engineering, Sriwijaya University, Jl. R. Soeprapto, Bukit Besar South Sumatera, Palembang, Indonesia",
+    "correspondance": "Firdaus; Department of Civil Engineering, Faculty of Engineering, Sriwijaya University, Palembang, Jl. R. Soeprapto, Bukit Besar South Sumatera, Indonesia; email: irdaus.unsri01@gmail.com"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Short Single-Lead ECG Signal Delineation-Based Deep Learning: Implementation in Automatic Atrial Fibrillation Identification",
+    "nama_jurnal": "Sensors",
+    "sourceid": "130124",
+    "cover_date": "2022-03-01",
+    "doi": "10.3390/s22062329",
+    "scopus_eid": "2-s2.0-85126845186",
+    "issn": "14248220",
+    "eissn": null,
+    "authors": "Tutuko, Bambang (53265010700); Rachmatullah, Muhammad Naufal (57204825846); Darmawahyuni, Annisa (57212509655); Nurmaini, Siti (26639610000); Tondas, Alexander Edo (57211111907); Passarella, Rossi (35318287200); Partan, Radiyati Umi (57190664693); Rifai, Ahmad (57213361065); Sapitri, Ade Iriani (57220031593); Firdaus, Firdaus (56582818700)",
+    "authors_affils": "Tutuko B., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Tondas A.E., Department of Cardiology & Vascular Medicine, Dr. Mohammad Hoesin Hospital, Palembang, 30126, Indonesia; Passarella R., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Partan R.U., Faculty of Medicine, Universitas Sriwijaya, Palembang, 30139, Indonesia; Rifai A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Sapitri A.I., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Firdaus F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "Author Classification on Bibliographic Data Using Capsule Networks Architecture",
+    "nama_jurnal": "International Conference on Electrical Engineering, Computer Science and Informatics (EECSI)",
+    "sourceid": "21100856637",
+    "cover_date": "2022-01-01",
+    "doi": "10.23919/EECSI56542.2022.9946586",
+    "scopus_eid": "2-s2.0-85142756391",
+    "issn": "2407439X",
+    "eissn": null,
+    "authors": "Firdaus (56582818700); Alqarni, Wais (58071844000); Nurmaini, Siti (26639610000); Darmawahyuni, Annisa (57212509655); Sapitri, Ade Iriani (57220031593); Rachmatullah, Muhammad Naufal (57204825846); Lestari, Suci Dwi (57224169156)",
+    "authors_affils": "Firdaus, Universitas Sriwijaya, Intelligent System Research Group, Palembang, 30137, Indonesia; Alqarni W., Universitas Sriwijaya, Intelligent System Research Group, Palembang, 30137, Indonesia; Nurmaini S., Universitas Sriwijaya, Intelligent System Research Group, Palembang, 30137, Indonesia; Darmawahyuni A., Universitas Sriwijaya, Intelligent System Research Group, Palembang, 30137, Indonesia; Sapitri A.I., Universitas Sriwijaya, Intelligent System Research Group, Palembang, 30137, Indonesia; Rachmatullah M.N., Universitas Sriwijaya, Intelligent System Research Group, Palembang, 30137, Indonesia; Lestari S.D., Universitas Sriwijaya, Intelligent System Research Group, Palembang, 30137, Indonesia",
+    "correspondance": null
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "Experimental Convolutional-Recurrent Network in ECG Rhythm for Atrial Fibrillation Classification",
+    "nama_jurnal": "International Conference on Electrical Engineering, Computer Science and Informatics (EECSI)",
+    "sourceid": "21100856637",
+    "cover_date": "2022-01-01",
+    "doi": "10.23919/EECSI56542.2022.9946544",
+    "scopus_eid": "2-s2.0-85142685341",
+    "issn": "2407439X",
+    "eissn": null,
+    "authors": "Darmawahyuni, Annisa (57212509655); Tutuko, Bambang (53265010700); Rachmatullah, Muhammad Naufal (57204825846); Nurmaini, Siti (26639610000); Firdaus, Firdaus (56582818700); Wulandari, Putri (57982262600)",
+    "authors_affils": "Darmawahyuni A., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, South Sumatera, Palembang, Indonesia; Tutuko B., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, South Sumatera, Palembang, Indonesia; Rachmatullah M.N., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, South Sumatera, Palembang, Indonesia; Nurmaini S., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, South Sumatera, Palembang, Indonesia; Firdaus F., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, South Sumatera, Palembang, Indonesia; Wulandari P., Universitas Sriwijaya, Intelligent System Research Group, Faculty of Computer Science, South Sumatera, Palembang, Indonesia",
+    "correspondance": null
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "FetalNet: Low-light fetal echocardiography enhancement and dense convolutional network classifier for improving heart defect prediction",
+    "nama_jurnal": "Informatics in Medicine Unlocked",
+    "sourceid": "21100780477",
+    "cover_date": "2022-01-01",
+    "doi": "10.1016/j.imu.2022.101136",
+    "scopus_eid": "2-s2.0-85142444782",
+    "issn": "23529148",
+    "eissn": null,
+    "authors": "Sutarno, Sutarno (59139239800); Nurmaini, Siti (26639610000); Partan, Radiyati Umi (57190664693); Sapitri, Ade Iriani (57220031593); Tutuko, Bambang (53265010700); Naufal Rachmatullah, Muhammad (57204825846); Darmawahyuni, Annisa (57212509655); Firdaus, Firdaus (56582818700); Bernolian, Nuswil (57191055928); Sulistiyo, Deny (57977041900)",
+    "authors_affils": "Sutarno S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indonesia, Doctoral Program, Faculty of Engineering, Universitas Sriwijaya, Indonesia; Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Partan R.U., Faculty of Medicine, Universitas Sriwijaya, Indonesia; Sapitri A.I., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Tutuko B., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Naufal Rachmatullah M., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Firdaus F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Bernolian N., Division of Fetomaternal, Department of Obstetrics and Gynaecology, Mohammad Hoesin General Hospital, Indonesia; Sulistiyo D., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: sitinurmaini@gmail.com"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Deep learning-based electrocardiogram rhythm and beat features for heart abnormality classification",
+    "nama_jurnal": "PeerJ Computer Science",
+    "sourceid": "21100830173",
+    "cover_date": "2022-01-01",
+    "doi": "10.7717/PEERJ-CS.825",
+    "scopus_eid": "2-s2.0-85126377829",
+    "issn": null,
+    "eissn": "23765992",
+    "authors": "Darmawahyuni, Annisa (57212509655); Nurmaini, Siti (26639610000); Rachmatullah, Muhammad Naufal (57204825846); Tutuko, Bambang (53265010700); Sapitri, Ade Iriani (57220031593); Firdaus, Firdaus (56582818700); Fansyuri, Ahmad (57488003500); Predyansyah, Aldi (57487895200)",
+    "authors_affils": "Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Tutuko B., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Sapitri A.I., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Firdaus F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Fansyuri A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Predyansyah A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; email: sitinurmaini@gmail.com"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Deep learning-based computer-aided fetal echocardiography: Application to heart standard view segmentation for congenital heart defects detection",
+    "nama_jurnal": "Sensors",
+    "sourceid": "130124",
+    "cover_date": "2021-12-01",
+    "doi": "10.3390/s21238007",
+    "scopus_eid": "2-s2.0-85120178853",
+    "issn": "14248220",
+    "eissn": null,
+    "authors": "Nurmaini, Siti (26639610000); Rachmatullah, Muhammad Naufal (57204825846); Sapitri, Ade Iriani (57220031593); Darmawahyuni, Annisa (57212509655); Tutuko, Bambang (53265010700); Firdaus, Firdaus (56582818700); Partan, Radiyati Umi (57190664693); Bernolian, Nuswil (57191055928)",
+    "authors_affils": "Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Sapitri A.I., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Tutuko B., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Firdaus F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Partan R.U., Faculty of Medicine, Universitas Sriwijaya, Palembang, 30139, Indonesia; Bernolian N., Division of Maternal\u2010Fetal Medicine, Department of Obstetrics and Gynecology, Mohammad Hoesin General Hospital, Palembang, 30126, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "AFibNet: an implementation of atrial fibrillation detection with convolutional neural network",
+    "nama_jurnal": "BMC Medical Informatics and Decision Making",
+    "sourceid": "23602",
+    "cover_date": "2021-12-01",
+    "doi": "10.1186/s12911-021-01571-1",
+    "scopus_eid": "2-s2.0-85110385243",
+    "issn": null,
+    "eissn": "14726947",
+    "authors": "Tutuko, Bambang (53265010700); Nurmaini, Siti (26639610000); Tondas, Alexander Edo (57211111907); Rachmatullah, Muhammad Naufal (57204825846); Darmawahyuni, Annisa (57212509655); Esafri, Ria (57226085180); Firdaus, Firdaus (56582818700); Sapitri, Ade Iriani (57220031593)",
+    "authors_affils": "Tutuko B., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Tondas A.E., Department of Cardiology and Vascular Medicine, Dr. Mohammad Hoesin Hospital, Palembang, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Esafri R., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Firdaus F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Sapitri A.I., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: sitinurmaini@gmail.com"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Convolutional neural network for semantic segmentation of fetal echocardiography based on four-chamber view",
+    "nama_jurnal": "Bulletin of Electrical Engineering and Informatics",
+    "sourceid": "21100826382",
+    "cover_date": "2021-08-01",
+    "doi": "10.11591/EEI.V10I4.3060",
+    "scopus_eid": "2-s2.0-85111079693",
+    "issn": "20893191",
+    "eissn": "23029285",
+    "authors": "Rachmatullah, M.N. (57204825846); Nurmaini, Siti (26639610000); Sapitri, A.I. (57220031593); Darmawahyuni, A. (57212509655); Tutuko, B. (53265010700); Firdaus (56582818700)",
+    "authors_affils": "Rachmatullah M.N., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Sumatera Selatan, Palembang, Indonesia; Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Sumatera Selatan, Palembang, Indonesia; Sapitri A.I., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Sumatera Selatan, Palembang, Indonesia; Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Sumatera Selatan, Palembang, Indonesia; Tutuko B., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Sumatera Selatan, Palembang, Indonesia; Firdaus, Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Sumatera Selatan, Palembang, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Sumatera Selatan, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Neural network technique with deep structure for improving author homonym and synonym classification in digital libraries",
+    "nama_jurnal": "Telkomnika (Telecommunication Computing Electronics and Control)",
+    "sourceid": "21100256101",
+    "cover_date": "2021-08-01",
+    "doi": "10.12928/TELKOMNIKA.v19i4.18878",
+    "scopus_eid": "2-s2.0-85108215365",
+    "issn": "16936930",
+    "eissn": "23029293",
+    "authors": "Firdaus (56582818700); Nurmaini, Siti (26639610000); Putra, Varindo Ockta Keneddi (57222485646); Darmawahyuni, Annisa (57212509655); Malik, Reza Firsandaya (55976994100); Rachmatullah, Muhammad Naufal (57204825846); Juliano, Andre Herviant (57217120213); Nugraha, Tio Artha (57222475600)",
+    "authors_affils": "Firdaus, Intelligent Systems Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; Nurmaini S., Intelligent Systems Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; Putra V.O.K., Intelligent Systems Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; Darmawahyuni A., Intelligent Systems Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; Malik R.F., Communication Networks and Information Security Research Lab, Universitas Sriwijaya, Palembang, 30139, Indonesia; Rachmatullah M.N., Intelligent Systems Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; Juliano A.H., Intelligent Systems Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; Nugraha T.A., Intelligent Systems Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent Systems Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; email: siti_nurmaini@unsri.c.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Unidirectional-bidirectional recurrent networks for cardiac disorders classification",
+    "nama_jurnal": "Telkomnika (Telecommunication Computing Electronics and Control)",
+    "sourceid": "21100256101",
+    "cover_date": "2021-06-01",
+    "doi": "10.12928/TELKOMNIKA.v19i3.18876",
+    "scopus_eid": "2-s2.0-85102797781",
+    "issn": "16936930",
+    "eissn": "23029293",
+    "authors": "Darmawahyuni, Annisa (57212509655); Nurmaini, Siti (26639610000); Rachmatullah, Muhammad Naufal (57204825846); Firdaus, Firdaus (56582818700); Tutuko, Bambang (53265010700)",
+    "authors_affils": "Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Firdaus F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Tutuko B., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Author identification in bibliographic data using deep neural networks",
+    "nama_jurnal": "Telkomnika (Telecommunication Computing Electronics and Control)",
+    "sourceid": "21100256101",
+    "cover_date": "2021-06-01",
+    "doi": "10.12928/TELKOMNIKA.v19i3.18877",
+    "scopus_eid": "2-s2.0-85102794101",
+    "issn": "16936930",
+    "eissn": "23029293",
+    "authors": "Firdaus (56582818700); Nurmaini, Siti (26639610000); Malik, Reza Firsandaya (55976994100); Darmawahyuni, Annisa (57212509655); Rachmatullah, Muhammad Naufal (57204825846); Juliano, Andre Herviant (57217120213); Nugraha, Tio Artha (57222475600); Putra, Varindo Ockta Keneddi (57222485646)",
+    "authors_affils": "Firdaus, Intelligent Systems Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; Nurmaini S., Intelligent Systems Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; Malik R.F., Communication Networks and Information Security Research Lab, Universitas Sriwijaya, Palembang, 30139, Indonesia; Darmawahyuni A., Intelligent Systems Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; Rachmatullah M.N., Intelligent Systems Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; Juliano A.H., Intelligent Systems Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; Nugraha T.A., Intelligent Systems Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; Putra V.O.K., Intelligent Systems Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent Systems Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; email: siti_nurmaini@unsri.c.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "Author Matching Classification on a Highly Imbalanced Bibliographic Data using Cost-Sensitive Deep Neural Network",
+    "nama_jurnal": "Proceedings - 3rd International Conference on Informatics, Multimedia, Cyber, and Information System, ICIMCIS 2021",
+    "sourceid": "21101082205",
+    "cover_date": "2021-01-01",
+    "doi": "10.1109/ICIMCIS53775.2021.9699331",
+    "scopus_eid": "2-s2.0-85127087260",
+    "issn": null,
+    "eissn": null,
+    "authors": "Firdaus (56582818700); Lestari, Suci Dwi (57224169156); Nurmaini, Siti (26639610000); Malik, Reza Firsandaya (55976994100); Rachmatullah, Muhammad Naufal (57204825846); Darmawahyuni, Annisa (57212509655); Sapitri, Ade Iriani (57220031593); El Qiliqsandy, Mohammad (57551865000)",
+    "authors_affils": "Firdaus, Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Lestari S.D., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Nurmaini S., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Malik R.F., Universitas Sriwijaya, Communication Networks and Information Security Research Lab, Palembang, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Darmawahyuni A., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Sapitri A.I., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; El Qiliqsandy M., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Beat-to-Beat Electrocardiogram Waveform Classification Based on a Stacked Convolutional and Bidirectional Long Short-Term Memory",
+    "nama_jurnal": "IEEE Access",
+    "sourceid": "21100374601",
+    "cover_date": "2021-01-01",
+    "doi": "10.1109/ACCESS.2021.3092631",
+    "scopus_eid": "2-s2.0-85112237907",
+    "issn": null,
+    "eissn": "21693536",
+    "authors": "Nurmaini, Siti (26639610000); Darmawahyuni, Annisa (57212509655); Rachmatullah, Muhammad Naufal (57204825846); Effendi, Jannes (57221207064); Sapitri, Ade Iriani (57220031593); Firdaus, Firdaus (56582818700); Tutuko, Bambang (53265010700)",
+    "authors_affils": "Nurmaini S., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Darmawahyuni A., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Effendi J., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Sapitri A.I., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Firdaus F., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Tutuko B., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; email: sitinurmaini@gmail.com"
+  },
+  {
+    "signature": [
+      "scopus"
+    ],
+    "type": "Article",
+    "title": "Machine Learning Techniques with LowDimensional Feature Extraction for Improving the Generalizability of Cardiac Arrhythmia",
+    "nama_jurnal": "IAENG International Journal of Computer Science",
+    "sourceid": "15900154752",
+    "cover_date": "2021-01-01",
+    "doi": null,
+    "scopus_eid": "2-s2.0-85109189314",
+    "issn": "1819656X",
+    "eissn": "18199224"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Delineation of electrocardiogram morphologies by using discrete wavelet transforms",
+    "nama_jurnal": "Indonesian Journal of Electrical Engineering and Computer Science",
+    "sourceid": "21100799500",
+    "cover_date": "2021-01-01",
+    "doi": "10.11591/ijeecs.v21.i4.pp159-167",
+    "scopus_eid": "2-s2.0-85103181450",
+    "issn": "25024752",
+    "eissn": "25024760",
+    "authors": "Darmawahyuni, Annisa (57212509655); Nurmaini, Siti (26639610000); Supriansyah, Hanif Habibie (57222554545); Rizki Fauzi, Muhammad Irham (57222552114); Rachmatullah, Muhammad Naufal (57204825846); Firdaus, Firdaus (56582818700); Tutuko, Bambang (53265010700)",
+    "authors_affils": "Darmawahyuni A., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Nurmaini S., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Supriansyah H.H., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Rizki Fauzi M.I., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Firdaus F., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Tutuko B., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya Palembang, 30139, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Electrocardiogram signal classification for automated delineation using bidirectional long short-term memory",
+    "nama_jurnal": "Informatics in Medicine Unlocked",
+    "sourceid": "21100780477",
+    "cover_date": "2021-01-01",
+    "doi": "10.1016/j.imu.2020.100507",
+    "scopus_eid": "2-s2.0-85098484137",
+    "issn": "23529148",
+    "eissn": null,
+    "authors": "Nurmaini, Siti (26639610000); Tondas, Alexander Edo (57211111907); Darmawahyuni, Annisa (57212509655); Rachmatullah, Muhammad Naufal (57204825846); Effendi, Jannes (57221207064); Firdaus, Firdaus (56582818700); Tutuko, Bambang (53265010700)",
+    "authors_affils": "Nurmaini S., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Tondas A.E., Department of Cardiology & Vascular Medicine, Dr. Mohammad Hoesin Hospital, Palembang, Indonesia; Darmawahyuni A., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Effendi J., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Firdaus F., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Tutuko B., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus"
+    ],
+    "type": "Article",
+    "title": "Automated detection of COVID-19 infected lesion on computed tomography images using faster-RCNNs",
+    "nama_jurnal": "Engineering Letters",
+    "sourceid": "17800156701",
+    "cover_date": "2020-12-01",
+    "doi": null,
+    "scopus_eid": "2-s2.0-85096556537",
+    "issn": "1816093X",
+    "eissn": "18160948"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Robust detection of atrial fibrillation from short-term electrocardiogram using convolutional neural networks",
+    "nama_jurnal": "Future Generation Computer Systems",
+    "sourceid": "12264",
+    "cover_date": "2020-12-01",
+    "doi": "10.1016/j.future.2020.07.021",
+    "scopus_eid": "2-s2.0-85088032379",
+    "issn": "0167739X",
+    "eissn": null,
+    "authors": "Nurmaini, Siti (26639610000); Tondas, Alexander Edo (57211111907); Darmawahyuni, Annisa (57212509655); Rachmatullah, Muhammad Naufal (57204825846); Umi Partan, Radiyati (57218139907); Firdaus, Firdaus (56582818700); Tutuko, Bambang (53265010700); Pratiwi, Ferlita (57218141602); Juliano, Andre Herviant (57217120213); Khoirani, Rahmi (57218144655)",
+    "authors_affils": "Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Tondas A.E., Department of Cardiology & Vascular Medicine, Dr. Mohammad Hoesin Hospital, Palembang, Indonesia; Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Umi Partan R., Faculty of Medicine, Universitas Sriwijaya, Indonesia; Firdaus F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Tutuko B., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Pratiwi F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Juliano A.H., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Khoirani R., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Potential for a web-based management information system to improve malaria control: An exploratory study in the Lahat District, South Sumatra Province, Indonesia",
+    "nama_jurnal": "PLoS ONE",
+    "sourceid": "10600153309",
+    "cover_date": "2020-06-01",
+    "doi": "10.1371/journal.pone.0229838",
+    "scopus_eid": "2-s2.0-85086354994",
+    "issn": null,
+    "eissn": "19326203",
+    "authors": "Hasyim, Hamzah (57200911734); Firdaus, Firdaus (56582818700); Prabawa, Artha (57214688998); Dale, Pat (7101987682); Harapan, Harapan (55844857500); Groneberg, David A. (7004564948); Kuch, Ulrich (57203015779); M\u00fcller, Ruth (25653255200)",
+    "authors_affils": "Hasyim H., Institute for Occupational Medicine, Social Medicine and Environmental Medicine, Faculty of Medicine, Goethe University, Frankfurt am Main, Germany, Faculty of Public Health, Sriwijaya University, Indralaya, South Sumatra Province, Indonesia; Firdaus F., Intelligence System Research Group, Faculty of Computer Science, Sriwijaya University, Indralaya, South Sumatra Province, Indonesia; Prabawa A., Department of Biostatistics and Population, Faculty of Public Health, Universitas Indonesia, Depok, Indonesia; Dale P., Environmental Futures Research Institute (EFRI), School of Environment & Science, Griffith University, Nathan, QLD, Australia; Harapan H., Medical Research Unit, School of Medicine, Universitas Syiah Kuala, Banda Aceh, Indonesia; Groneberg D.A., Institute for Occupational Medicine, Social Medicine and Environmental Medicine, Faculty of Medicine, Goethe University, Frankfurt am Main, Germany; Kuch U., Institute for Occupational Medicine, Social Medicine and Environmental Medicine, Faculty of Medicine, Goethe University, Frankfurt am Main, Germany; M\u00fcller R., Institute for Occupational Medicine, Social Medicine and Environmental Medicine, Faculty of Medicine, Goethe University, Frankfurt am Main, Germany, Unit of Entomology, Institute of Tropical Medicine, Antwerp, Belgium",
+    "correspondance": "H. Hasyim; Institute for Occupational Medicine, Social Medicine and Environmental Medicine, Faculty of Medicine, Goethe University, Frankfurt am Main, Germany; email: hamzah.hasyim@stud.uni-frankfurt.de"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "The impact of Negative to Positive Training Dataset Ratio on Atrial Fibrillation Classification Machine Learning Algorithms Performance",
+    "nama_jurnal": "Journal of Physics: Conference Series",
+    "sourceid": "130053",
+    "cover_date": "2020-05-28",
+    "doi": "10.1088/1742-6596/1500/1/012131",
+    "scopus_eid": "2-s2.0-85086345153",
+    "issn": "17426588",
+    "eissn": "17426596",
+    "authors": "Firdaus (56582818700); Juliano, Andre Herviant (57217120213); Rachmatullah, Naufal (57204825846); Rafflesia, Sarifah Putri (57217119473); Hardiyanti, Dinna Yunika (57217117465); Zarkasi, Ahmad (57348660400); Arisanti, Ferlita Pratiwi (57217118596); Nurmaini, Siti (26639610000)",
+    "authors_affils": "Firdaus, Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indralaya, Indonesia; Juliano A.H., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indralaya, Indonesia; Rachmatullah N., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indralaya, Indonesia; Rafflesia S.P., Computer Science Faculty, Universitas Sriwijaya, Indralaya, Indonesia; Hardiyanti D.Y., Computer Science Faculty, Universitas Sriwijaya, Indralaya, Indonesia; Zarkasi A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indralaya, Indonesia; Arisanti F.P., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indralaya, Indonesia; Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indralaya, Indonesia",
+    "correspondance": null
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Accurate detection of septal defects with fetal ultrasonography images using deep learning-based multiclass instance segmentation",
+    "nama_jurnal": "IEEE Access",
+    "sourceid": "21100374601",
+    "cover_date": "2020-01-01",
+    "doi": "10.1109/ACCESS.2020.3034367",
+    "scopus_eid": "2-s2.0-85100291443",
+    "issn": null,
+    "eissn": "21693536",
+    "authors": "Nurmaini, Siti (26639610000); Rachmatullah, Muhammad Naufal (57204825846); Sapitri, Ade Iriani (57220031593); Darmawahyuni, Annisa (57212509655); Jovandy, Adithia (57221817509); Firdaus, Firdaus (56582818700); Tutuko, Bambang (53265010700); Passarella, Rossi (35318287200)",
+    "authors_affils": "Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Sapitri A.I., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Jovandy A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Firdaus F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Tutuko B., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Passarella R., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Congestive heart failure waveform classification based on short time-step analysis with recurrent network",
+    "nama_jurnal": "Informatics in Medicine Unlocked",
+    "sourceid": "21100780477",
+    "cover_date": "2020-01-01",
+    "doi": "10.1016/j.imu.2020.100441",
+    "scopus_eid": "2-s2.0-85092164396",
+    "issn": "23529148",
+    "eissn": null,
+    "authors": "Darmawahyuni, Annisa (57212509655); Nurmaini, Siti (26639610000); Yuwandini, Meiryka (57219307630); Muhammad Naufal Rachmatullah (59159436200); Firdaus, Firdaus (56582818700); Tutuko, Bambang (53265010700)",
+    "authors_affils": "Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Yuwandini M., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Muhammad Naufal Rachmatullah, Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Firdaus F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; Tutuko B., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Deep learning-based stacked denoising and autoencoder for ECG heartbeat classification",
+    "nama_jurnal": "Electronics (Switzerland)",
+    "sourceid": "21100829272",
+    "cover_date": "2020-01-01",
+    "doi": "10.3390/electronics9010135",
+    "scopus_eid": "2-s2.0-85078300444",
+    "issn": null,
+    "eissn": "20799292",
+    "authors": "Nurmaini, Siti (26639610000); Darmawahyuni, Annisa (57212509655); Mukti, Akhmad Noviar Sakti (57214124150); Rachmatullah, Muhammad Naufal (57204825846); Firdaus, Firdaus (56582818700); Tutuko, Bambang (53265010700)",
+    "authors_affils": "Nurmaini S., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Darmawahyuni A., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Mukti A.N.S., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Firdaus F., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; Tutuko B., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30139, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "Garbage Monitoring and Warning System",
+    "nama_jurnal": "ICECOS 2019 - 3rd International Conference on Electrical Engineering and Computer Science, Proceeding",
+    "sourceid": "21101007370",
+    "cover_date": "2019-10-01",
+    "doi": "10.1109/ICECOS47637.2019.8984545",
+    "scopus_eid": "2-s2.0-85086009158",
+    "issn": null,
+    "eissn": null,
+    "authors": "Husni, Nyayu Latifah (57190251646); Robi (57217065015); Prihatini, Ekawati (57206730900); Nurhaida (57217065210); Silvia, Ade (57200567267); Firdaus (56582818700)",
+    "authors_affils": "Husni N.L., Politeknik Negeri Sriwijaya, Electrical Engineering, Palembang, Indonesia; Robi, Politeknik Negeri Sriwijaya, Electrical Engineering, Palembang, Indonesia; Prihatini E., Politeknik Negeri Sriwijaya, Electrical Engineering, Palembang, Indonesia; Nurhaida, Politeknik Negeri Sriwijaya, Electrical Engineering, Palembang, Indonesia; Silvia A., Politeknik Negeri Sriwijaya, Electrical Engineering, Palembang, Indonesia; Firdaus, Universitas Sriwijaya, Faculty of Computer Science, Palembang, Indonesia",
+    "correspondance": null
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "Abnormality Heartbeat Classification of ECG Signal Using Deep Neural Network and Autoencoder",
+    "nama_jurnal": "Proceedings - 1st International Conference on Informatics, Multimedia, Cyber and Information System, ICIMCIS 2019",
+    "sourceid": "21100987485",
+    "cover_date": "2019-10-01",
+    "doi": "10.1109/ICIMCIS48181.2019.8985206",
+    "scopus_eid": "2-s2.0-85081113335",
+    "issn": null,
+    "eissn": null,
+    "authors": "Putra, Bayu Wijaya (57215536908); Fachrurrozi, Muhammad (56695136000); Sanjaya, M. Rudi (57215539353); Firdaus (56582818700); Muliawati, Anita (57204154823); Satria Mukti, Akhmad Noviar (57215539657); Nurmaini, Siti (26639610000)",
+    "authors_affils": "Putra B.W., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Fachrurrozi M., Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Sanjaya M.R., Faculty of Computer Science, Universitas Sriwijaya, Palembang, Indonesia; Firdaus, Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Muliawati A., Universitas Pembangunan Nasional Veteran Jakarta, Information System Department, Jakarta, Indonesia; Satria Mukti A.N., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia; Nurmaini S., Intelligent System Research Group, Universitas Sriwijaya, Palembang, Indonesia",
+    "correspondance": null
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "An automated ECG beat classification system using deep neural networks with an unsupervised feature extraction technique",
+    "nama_jurnal": "Applied Sciences (Switzerland)",
+    "sourceid": "21100829268",
+    "cover_date": "2019-07-01",
+    "doi": "10.3390/app9142921",
+    "scopus_eid": "2-s2.0-85091043016",
+    "issn": null,
+    "eissn": "20763417",
+    "authors": "Nurmaini, Siti (26639610000); Partan, Radiyati Umi (57190664693); Caesarendra, Wahyu (33067448100); Dewi, Tresna (56106827800); Rahmatullah, Muhammad Naufal (57221387653); Darmawahyuni, Annisa (57212509655); Bhayyu, Vicko (57212866837); Firdaus, Firdaus (56582818700)",
+    "authors_affils": "Nurmaini S., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Jl. Raya Palembang-Prabumulih KM. 32, Indralaya, 30662, Indonesia; Partan R.U., Faculty of Medicine, Universitas Sriwijaya, Jl. Raya Palembang-Prabumulih KM. 32, Indralaya, 30662, Indonesia; Caesarendra W., Faculty of Integrated Technologies, Universiti Brunei Darussalam, Jalan Tungku Link, Gadong, BE 1410, Brunei Darussalam, Mechanical Engineering Department, Faculty of Engineering, Diponegoro University, Jl. Prof. Soedharto SH, Tembalang, Semarang, 50275, Indonesia; Dewi T., Electrical Engineering Department, Politeknik Negeri Sriwijaya, Jalan Srijaya Negara, Palembang, 30139, Indonesia; Rahmatullah M.N., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Jl. Raya Palembang-Prabumulih KM. 32, Indralaya, 30662, Indonesia; Darmawahyuni A., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Jl. Raya Palembang-Prabumulih KM. 32, Indralaya, 30662, Indonesia; Bhayyu V., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Jl. Raya Palembang-Prabumulih KM. 32, Indralaya, 30662, Indonesia; Firdaus F., Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Jl. Raya Palembang-Prabumulih KM. 32, Indralaya, 30662, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Faculty of Computer Science, Universitas Sriwijaya, Indralaya, Jl. Raya Palembang-Prabumulih KM. 32, 30662, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Deep learning with a recurrent network structure in the sequence modeling of imbalanced data for ECG-rhythm classifier",
+    "nama_jurnal": "Algorithms",
+    "sourceid": "21100199795",
+    "cover_date": "2019-06-01",
+    "doi": "10.3390/a12060118",
+    "scopus_eid": "2-s2.0-85074353230",
+    "issn": null,
+    "eissn": "19994893",
+    "authors": "Darmawahyuni, Annisa (57212509655); Nurmaini, Siti (26639610000); Sukemi (57216960334); Caesarendra, Wahyu (33067448100); Bhayyu, Vicko (57212866837); Rachmatullah, M Naufal (57204825846); Firdaus (56582818700)",
+    "authors_affils": "Darmawahyuni A., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; Nurmaini S., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; Sukemi, Faculty of Computer Science, Universitas Sriwijaya, Palembang, 30137, Indonesia; Caesarendra W., Faculty of Integrated Technologies, Universiti Brunei Darussalam, Jalan Tungku Link, Gadong, BE, 1410, Brunei Darussalam, Mechanical Engineering Department, Faculty of Engineering, Diponegoro University, Jl. Prof. Soedharto SH, Tembalang, Semarang, 50275, Indonesia; Bhayyu V., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; Rachmatullah M.N., Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; Firdaus, Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia",
+    "correspondance": "S. Nurmaini; Intelligent System Research Group, Universitas Sriwijaya, Palembang, 30137, Indonesia; email: siti_nurmaini@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "Garbage Box (G-Box) Designing and Monitoring",
+    "nama_jurnal": "34th International Technical Conference on Circuits/Systems, Computers and Communications, ITC-CSCC 2019",
+    "sourceid": "21100926502",
+    "cover_date": "2019-06-01",
+    "doi": "10.1109/ITC-CSCC.2019.8793335",
+    "scopus_eid": "2-s2.0-85071427277",
+    "issn": null,
+    "eissn": null,
+    "authors": "Husni, Nyayu Latifah (57190251646); Handayani, Ade Silvia (57200567267); Firdaus (56582818700); Muslimin, Selamet (57205620718); Alfarizal, Niksen (57206731746); Uwais (57210789151)",
+    "authors_affils": "Husni N.L., Electrical Department, State Polytechnic of Sriwijaya, Indonesia; Handayani A.S., Electrical Department, State Polytechnic of Sriwijaya, Indonesia; Firdaus, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Muslimin S., Electrical Department, State Polytechnic of Sriwijaya, Indonesia; Alfarizal N., Electrical Department, State Polytechnic of Sriwijaya, Indonesia; Uwais, Electrical Department, State Polytechnic of Sriwijaya, Indonesia",
+    "correspondance": null
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "Implementation of fire image processing for land fire detection using color filtering method",
+    "nama_jurnal": "Journal of Physics: Conference Series",
+    "sourceid": "130053",
+    "cover_date": "2019-04-16",
+    "doi": "10.1088/1742-6596/1196/1/012003",
+    "scopus_eid": "2-s2.0-85065711900",
+    "issn": "17426588",
+    "eissn": "17426596",
+    "authors": "Zarkasi, Ahmad (57348660400); Nurmaini, Siti (26639610000); Stiawan, Deris (36449642900); Firdaus (56582818700); Abdurahman (57200989653); Deri Amanda, Cora (57208751488)",
+    "authors_affils": "Zarkasi A., Department of Computer Engineering, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Nurmaini S., Department of Computer Engineering, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Stiawan D., Department of Computer Engineering, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Firdaus, Department of Computer Engineering, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Abdurahman, Department of Computer Engineering, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Deri Amanda C., Department of Computer Engineering, Faculty of Computer Science, Universitas Sriwijaya, Indonesia",
+    "correspondance": null
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "An Integrated Child Safety using Geo-fencing Information on Mobile Devices",
+    "nama_jurnal": "Proceedings of 2018 International Conference on Electrical Engineering and Computer Science, ICECOS 2018",
+    "sourceid": "21100899280",
+    "cover_date": "2019-01-07",
+    "doi": "10.1109/ICECOS.2018.8605200",
+    "scopus_eid": "2-s2.0-85061935378",
+    "issn": null,
+    "eissn": null,
+    "authors": "Raflesia, Sarifah Putri (57189212932); Firdaus (56582818700); Lestarini, Dinda (57189223313)",
+    "authors_affils": "Raflesia S.P., Computer Science Faculty, Universitas Sriwijaya, Indonesia; Firdaus, Computer Science Faculty, Universitas Sriwijaya, Indonesia; Lestarini D., Computer Science Faculty, Universitas Sriwijaya, Indonesia",
+    "correspondance": null
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "Breast Cancer Classification Using Deep Learning",
+    "nama_jurnal": "Proceedings of 2018 International Conference on Electrical Engineering and Computer Science, ICECOS 2018",
+    "sourceid": "21100899280",
+    "cover_date": "2019-01-07",
+    "doi": "10.1109/ICECOS.2018.8605180",
+    "scopus_eid": "2-s2.0-85061934641",
+    "issn": null,
+    "eissn": null,
+    "authors": "Jasmir (57206727457); Nurmaini, Siti (26639610000); Malik, Reza Firsandaya (55976994100); Abidin, Dodo Zaenal (57206723490); Zarkasi, Ahmad (57348660400); Kunang, Yesi Novaria (57206723142); Firdaus (56582818700)",
+    "authors_affils": "Jasmir, Intelligent System Research Group, Computer Enginnering STIKOM Dinamika Bangsa, Jambi, Indonesia; Nurmaini S., Intelligence System Research Group, Faculty of Computer Science, Sriwijaya University, Palembang, Indonesia; Malik R.F., Faculty of Computer Science, Sriwijaya University, Palembang, Indonesia; Abidin D.Z., Intelligent System Research Group, Computer Enginnering STIKOM Dinamika Bangsa, Jambi, Indonesia; Zarkasi A., Intelligent System Research Group, Computer Enginnering STIKOM Dinamika Bangsa, Jambi, Indonesia; Kunang Y.N., Intelligent System Research Group, Computer Enginnering STIKOM Dinamika Bangsa, Jambi, Indonesia; Firdaus, Intelligent System Research Group, Bina Darma University, Palembang, Indonesia",
+    "correspondance": null
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "Face Movement Detection Using Template Matching",
+    "nama_jurnal": "Proceedings of 2018 International Conference on Electrical Engineering and Computer Science, ICECOS 2018",
+    "sourceid": "21100899280",
+    "cover_date": "2019-01-07",
+    "doi": "10.1109/ICECOS.2018.8605215",
+    "scopus_eid": "2-s2.0-85061913053",
+    "issn": null,
+    "eissn": null,
+    "authors": "Zarkasi, Ahmad (57348660400); Nurmaini, Siti (26639610000); Stiawan, Deris (36449642900); Firdaus (56582818700); Ubaya, Huda (54897904800); Sanjaya, Yogie (57193132586); Kunang, Yesi Novaria (57206723142)",
+    "authors_affils": "Zarkasi A., Intelligence System Research Research Group, Faculty of Computer, Universitas Sriwijaya, Palembang, Indonesia; Nurmaini S., Intelligence System Research Research Group, Faculty of Computer, Universitas Sriwijaya, Palembang, Indonesia; Stiawan D., Intelligence System Research Research Group, Faculty of Computer, Universitas Sriwijaya, Palembang, Indonesia; Firdaus, Intelligence System Research Research Group, Faculty of Computer, Universitas Sriwijaya, Palembang, Indonesia; Ubaya H., Intelligence System Research Research Group, Faculty of Computer, Universitas Sriwijaya, Palembang, Indonesia; Sanjaya Y., Intelligence System Research Research Group, Faculty of Computer, Universitas Sriwijaya, Palembang, Indonesia; Kunang Y.N., Intelligence System Research Research Group, Faculty of Computer, Universitas Sriwijaya, Palembang, Indonesia",
+    "correspondance": null
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "Conceptual Modeling for Intelligent Knowledge-Based System in Agriculture: Case Study of Indonesia",
+    "nama_jurnal": "Proceedings of 2018 International Conference on Electrical Engineering and Computer Science, ICECOS 2018",
+    "sourceid": "21100899280",
+    "cover_date": "2019-01-07",
+    "doi": "10.1109/ICECOS.2018.8605249",
+    "scopus_eid": "2-s2.0-85061894421",
+    "issn": null,
+    "eissn": null,
+    "authors": "Raflesia, Sarifah Putri (57189212932); Pamosoaji, Anugrah K. (36810271600); Nurmaini, Siti (26639610000); Firdaus (56582818700); Lestarini, Dinda (57189223313)",
+    "authors_affils": "Raflesia S.P., Computer Science Faculty, Universitas Sriwijaya, Indonesia; Pamosoaji A.K., Department of Industrial Engineering, Universitas Atma Jaya Yogyakarta, Yogyakarta, Indonesia; Nurmaini S., Computer Science Faculty, Universitas Sriwijaya, Indonesia; Firdaus, Computer Science Faculty, Universitas Sriwijaya, Indonesia; Lestarini D., Computer Science Faculty, Universitas Sriwijaya, Indonesia",
+    "correspondance": null
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Article",
+    "title": "Opinion mining using machine learning approach: Case study of light rail transit development in Indonesia",
+    "nama_jurnal": "Indonesian Journal of Electrical Engineering and Computer Science",
+    "sourceid": "21100799500",
+    "cover_date": "2018-08-01",
+    "doi": "10.11591/ijeecs.v11.i2.pp791-796",
+    "scopus_eid": "2-s2.0-85060888395",
+    "issn": "25024752",
+    "eissn": "25024760",
+    "authors": "Raflesia, Sarifah Putri (57189212932); Lestarini, Dinda (57189223313); Rodiah, Desty (57205629547); Firdaus (56582818700)",
+    "authors_affils": "Raflesia S.P., Computer Science Faculty, Universitas Sriwijaya, Jl. Palembang-Indralaya KM.33, Indralaya, South Sumatra, Indonesia; Lestarini D., Computer Science Faculty, Universitas Sriwijaya, Jl. Palembang-Indralaya KM.33, Indralaya, South Sumatra, Indonesia; Rodiah D., Computer Science Faculty, Universitas Sriwijaya, Jl. Palembang-Indralaya KM.33, Indralaya, South Sumatra, Indonesia; Firdaus, Computer Science Faculty, Universitas Sriwijaya, Jl. Palembang-Indralaya KM.33, Indralaya, South Sumatra, Indonesia",
+    "correspondance": "D. Lestarini; Computer Science Faculty, Universitas Sriwijaya, Indralaya, Jl. Palembang-Indralaya KM.33, Indonesia; email: dinda@unsri.ac.id"
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "A rule-based method for living organisms classification",
+    "nama_jurnal": "IOP Conference Series: Materials Science and Engineering",
+    "sourceid": "19700200831",
+    "cover_date": "2018-01-01",
+    "doi": "10.1088/1757-899X/403/1/012082",
+    "scopus_eid": "2-s2.0-85054925037",
+    "issn": "17578981",
+    "eissn": "1757899X",
+    "authors": "Desiani, A. (57194026293); Arhami, M. (57204195094); Firdaus (56582818700); Maiyanti, S.I. (57204199266)",
+    "authors_affils": "Desiani A., Mathematics Departement, Faculty of Mathematics, Natural Science Universitas Sriwijaya, Indonesia; Arhami M., Informatics Engineering Department, Politeknik Negeri Lhokseumawe, Indonesia; Firdaus, Faculty of Computer Science, Universitas Sriwijaya, Indonesia; Maiyanti S.I., Mathematics Departement, Faculty of Mathematics, Natural Science Universitas Sriwijaya, Indonesia",
+    "correspondance": null
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "Information Framework of Pervasive Real Time Monitoring System: Case of Peat Land Forest Fires and Air Quality in South Sumatera, Indonesia",
+    "nama_jurnal": "IOP Conference Series: Materials Science and Engineering",
+    "sourceid": "19700200831",
+    "cover_date": "2017-04-19",
+    "doi": "10.1088/1757-899X/190/1/012029",
+    "scopus_eid": "2-s2.0-85018300790",
+    "issn": "17578981",
+    "eissn": "1757899X",
+    "authors": "Nurmaini, Siti (26639610000); Malik, Reza Firsandaya (55976994100); Stiawan, Deris (36449642900); Firdaus (56582818700); Saparudin (36004986300); Tutuko, Bambang (53265010700)",
+    "authors_affils": "Nurmaini S., Robotic and Control Research Lab, Computer Engineering Department, Universitas Sriwijaya, Indonesia; Malik R.F., Computer Networking Research Lab, Computer Engineering Department, Universitas Sriwijaya, Indonesia; Stiawan D., Computer Networking Research Lab, Computer Engineering Department, Universitas Sriwijaya, Indonesia; Firdaus, Robotic and Control Research Lab, Computer Engineering Department, Universitas Sriwijaya, Indonesia; Saparudin, Robotic and Control Research Lab, Computer Engineering Department, Universitas Sriwijaya, Indonesia; Tutuko B., Robotic and Control Research Lab, Computer Engineering Department, Universitas Sriwijaya, Indonesia",
+    "correspondance": null
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "Spatio-temporal analysis of South Sumatera hotspot distribution",
+    "nama_jurnal": "ICECOS 2017 - Proceeding of 2017 International Conference on Electrical Engineering and Computer Science: Sustaining the Cultural Heritage Toward the Smart Environment for Better Future",
+    "sourceid": "21100985716",
+    "cover_date": "2017-01-01",
+    "doi": "10.1109/ICECOS.2017.8167133",
+    "scopus_eid": "2-s2.0-85041688392",
+    "issn": null,
+    "eissn": null,
+    "authors": "Firdaus, F. (56582818700); Septriani, S. (57200561779); Meiriza, Alsella (57200567747); Malik, Reza Firsandaya (55976994100); Nurmaini, Siti (26639610000)",
+    "authors_affils": "Firdaus F., Computer Engineering Department, Universitas Sriwijaya, Sriwijaya, Indonesia; Septriani S., Information System Department, Universitas Sriwijaya, Sriwijaya, Indonesia; Meiriza A., Information System Department, Universitas Sriwijaya, Sriwijaya, Indonesia; Malik R.F., Computer Engineering Department, Universitas Sriwijaya, Sriwijaya, Indonesia; Nurmaini S., Robotic and Control Research Lab., Computer Engineering Department, Universitas Sriwijaya, Sriwijaya, Indonesia",
+    "correspondance": null
+  },
+  {
+    "signature": [
+      "scopus"
+    ],
+    "type": "Conference Paper",
+    "title": "Geofencing based technology towards child abuse prevention",
+    "nama_jurnal": "ICECOS 2017 - Proceeding of 2017 International Conference on Electrical Engineering and Computer Science: Sustaining the Cultural Heritage Toward the Smart Environment for Better Future",
+    "sourceid": "21100851204",
+    "cover_date": "2017-01-01",
+    "doi": "10.1109/ICECOS.2017.8167125",
+    "scopus_eid": "2-s2.0-85041657793",
+    "issn": null,
+    "eissn": null
+  },
+  {
+    "signature": [
+      "scopus",
+      "unsri_db"
+    ],
+    "type": "Conference Paper",
+    "title": "Information framework of pervasive real time monitoring system: Case of peat land forest fires and air quality in South Sumatera, Indonesia",
+    "nama_jurnal": "International Conference on Electrical Engineering, Computer Science and Informatics (EECSI)",
+    "sourceid": "21100856637",
+    "cover_date": "2016-01-01",
+    "doi": "10.1088/1757-899X/190/1/012029",
+    "scopus_eid": "2-s2.0-85075649394",
+    "issn": "2407439X",
+    "eissn": null,
+    "authors": "Nurmaini, Siti (26639610000); Malik, Reza Firsandaya (55976994100); Stiawan, Deris (36449642900); Firdaus (56582818700); Saparudin (36004986300); Tutuko, Bambang (53265010700)",
+    "authors_affils": "Nurmaini S., Robotic and Control Research Lab, Computer Engineering Department, Universitas Sriwijaya, Indonesia; Malik R.F., Computer Networking Research Lab, Computer Engineering Department, Universitas Sriwijaya, Indonesia; Stiawan D., Computer Networking Research Lab, Computer Engineering Department, Universitas Sriwijaya, Indonesia; Firdaus, Robotic and Control Research Lab, Computer Engineering Department, Universitas Sriwijaya, Indonesia; Saparudin, Robotic and Control Research Lab, Computer Engineering Department, Universitas Sriwijaya, Indonesia; Tutuko B., Robotic and Control Research Lab, Computer Engineering Department, Universitas Sriwijaya, Indonesia",
+    "correspondance": null
+  }
+]

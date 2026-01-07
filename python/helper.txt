@@ -1,0 +1,58 @@
+This helper is meant as an introduction to this system.
+
+A step by step guide on how to enble/disable working modules.
+
+There are a couple concepts that is necessary:
+1. Each module if not a sub-module is an object.
+2. There is 'performace tasks' that are threaded.
+3. Every operation is recorded in json file to ensure full log info. 
+4. Every operation is logged. ✅
+
+The actions performed in order:
+
+1. Create all necessary -> []
+2. Randomize Scopus key for init -> Check if correct, repeat otherwise ✅
+3. Use ScopusSearch by AUID of given arg. ✅
+4. Cleans results to what is necessary. ✅
+5. Combines all results into one completed_result JSON using the joiner object.
+    1. With scopus ✅
+    2. With unsri_db ✅
+    3. With citescore ✅
+
+
+necessaries to commit.
+
+jenis_karya_ilmiah, 
+title, ✅ <- title
+nama_jurnal, ✅ <- publicationName
+authors, 🟨 <- Author full names
+sourceid, ✅ <- source_id
+link_karya_ilmiah, x
+cover_date, ✅ <- coverDate
+doi, ✅ <- doi
+scopus_eid, ✅ <- eid
+publisher, 🟪 <- publisher from citescore elsavier's api
+issn, ✅ <- issn/eIssn
+percentile_terbit, 🟪
+citeScore_terbit, 🟪
+is_doaj_indexed, 🟦
+j_id, 🟫
+
+⬜id_dosen
+⬜id_karya_ilmiah
+is_fa 🟨 <- from unsri db.
+is_fa_unsri 🟨
+is_ca 🟨
+is_ca_unsri 🟨
+
+sourceid, ✅ <- source_id
+source_name, ✅ <- publicationName
+issn, ✅ <- issn/eIssn
+publisher, 🟪
+current_percentile 🟪
+current_citescore 🟪
+
+
+created_at, x
+updated_at, x
+deleted_at, x
